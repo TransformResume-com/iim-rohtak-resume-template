@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-rohtak-resume-template?ref=github)
 
-![IIM Rohtak Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25964-39ba-7341-bffb-8a5b5041eb19/1796801390887.webp)
+![IIM Rohtak Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25964-39ba-7341-bffb-8a5b5041eb19/1796801390887.webp)
 
 [Download the sample PDF](iim-rohtak-resume-template.pdf)
 
